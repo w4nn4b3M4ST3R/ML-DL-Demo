@@ -1,0 +1,27 @@
+[submodule "House-Price-Prediction"]
+	path = House-Price-Prediction
+	url = https://github.com/w4nn4b3M4ST3R/House-Price-Prediction
+[submodule "Titanic---ML-from-Disaster"]
+	path = Titanic---ML-from-Disaster
+	url = https://github.com/w4nn4b3M4ST3R/Titanic---ML-from-Disaster
+[submodule "CNN-from-Scratch-on-CIFAR-10"]
+	path = CNN-from-Scratch-on-CIFAR-10
+	url = https://github.com/w4nn4b3M4ST3R/CNN-from-Scratch-on-CIFAR-10
+[submodule "Telco-Customer-Churn"]
+	path = Telco-Customer-Churn
+	url = https://github.com/w4nn4b3M4ST3R/Telco-Customer-Churn
+[submodule "Classifying-Fungi-with-SVM"]
+	path = Classifying-Fungi-with-SVM
+	url = https://github.com/w4nn4b3M4ST3R/Classifying-Fungi-with-SVM
+[submodule "RL-with-FlappyGym"]
+	path = RL-with-FlappyGym
+	url = https://github.com/w4nn4b3M4ST3R/RL-with-FlappyGym
+[submodule "CarRacing-v3-PPO-Agent"]
+	path = CarRacing-v3-PPO-Agent
+	url = https://github.com/w4nn4b3M4ST3R/CarRacing-v3-PPO-Agent
+[submodule "Fashion-MNIST-ANN"]
+	path = Fashion-MNIST-ANN
+	url = https://github.com/w4nn4b3M4ST3R/Fashion-MNIST-ANN
+[submodule "Disease-Diagnosis"]
+	path = Disease-Diagnosis
+	url = https://github.com/w4nn4b3M4ST3R/Disease-Diagnosis
